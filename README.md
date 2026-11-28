@@ -36,3 +36,8 @@ Pour le chapitre 7, le décorateur `chronometrer` mesure le temps d’entraînem
 ~~~
 
 Documentation consultée · [pandas](https://pandas.pydata.org/docs/reference/api/pandas.read_csv.html) · [scikit-learn](https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LinearRegression.html) · [Tkinter](https://docs.python.org/fr/3/library/tkinter.html)
+
+
+## Formule pour la variable cible :
+
+G3 prédite = −0,341944 + (0,174239 × G1)+ (0,873623 × G2)− (0,144302 × failures) + (0,108281 × studytime)− (0,078639 × schoolsup)
